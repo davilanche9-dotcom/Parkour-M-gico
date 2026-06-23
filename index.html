@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parkour Mágico: O Grande Desafio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="ui">
+            <div id="level-display">Fase: <span id="current-level">1</span>/3</div>
+            <div id="instructions">Use [A][D] ou Setas para andar. [Espaço] ou [W] para pular!</div>
+        </div>
+
+        <div id="overlay">
+            <h1 id="overlay-title">Parkour Mágico</h1>
+            <p id="overlay-text">Clique no botão abaixo para iniciar seu desafio!</p>
+            <button id="restart-btn" onclick="restartGame()">Iniciar Jogo</button>
+        </div>
+
+        <div id="game-world">
+            <div id="player"></div>
+            <div id="portal"></div>
+            <div id="platforms"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
